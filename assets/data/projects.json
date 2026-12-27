@@ -504,6 +504,89 @@
               "caption": ""
             }
           ]
+        },
+        {
+          "heading": "",
+          "columns": "5",
+          "items": [
+            {
+              "src": "/assets/img/work/services-d’ADSIL-TOURING-slides_01.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/services-d’ADSIL-TOURING-slides_02.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/services-d’ADSIL-TOURING-slides_03.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/services-d’ADSIL-TOURING-slides_04.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/services-d’ADSIL-TOURING-slides_05.jpg",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "heading": "",
+          "columns": "4",
+          "items": [
+            {
+              "src": "/assets/img/work/carousel-Découvrez-le-monde-m3a-ADSIL-touring_01.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/carousel-Découvrez-le-monde-m3a-ADSIL-touring_02.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/carousel-Découvrez-le-monde-m3a-ADSIL-touring_03.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/carousel-Découvrez-le-monde-m3a-ADSIL-touring_04.jpg",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "heading": "",
+          "columns": "4",
+          "items": [
+            {
+              "src": "/assets/img/work/34.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/STORY.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/2..2jpg.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/7.jpg",
+              "video": "",
+              "caption": ""
+            }
+          ]
         }
       ],
       "files": [],
