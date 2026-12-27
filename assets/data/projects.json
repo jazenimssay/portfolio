@@ -610,7 +610,92 @@
       "services": "Social media design",
       "body": "## The brief\n\n_Add the brief, your approach, roughly how many posts, and the outcome._\n\n_If this ran alongside the logo work, say so. Doing identity and then applying it yourself is worth pointing out, because it means you saw whether your own system actually held up in use._\n\n***\n\n_This page still needs your details. See PROJECT-GAPS.md for what to add._",
       "galleryColumns": "2",
-      "gallery": [],
+      "gallery": [
+        {
+          "heading": "",
+          "columns": "2",
+          "items": [
+            {
+              "src": "/assets/img/work/2-1.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/11-1.jpg",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "heading": "",
+          "columns": "3",
+          "items": [
+            {
+              "src": "/assets/img/work/post1.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/post3.jpg",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/post2.jpg",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "heading": "",
+          "columns": "6",
+          "items": [
+            {
+              "src": "/assets/img/work/Artboard 1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 2-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 3-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 4-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 5-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 6-1.png",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "heading": "",
+          "columns": "1",
+          "items": [
+            {
+              "src": "/assets/img/work/fb-cove2r.jpg",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        }
+      ],
       "files": [],
       "link": "https://www.instagram.com/nour_el_imene_school/?hl=en",
       "date": "2022-03"
