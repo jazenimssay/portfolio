@@ -895,13 +895,61 @@
       "outcome": "Turned an unclear identity into posts that finally explained what the company did.",
       "featured": false,
       "size": "regular",
-      "summary": "When I joined, their identity was unclear and visually inconsistent. Social is where that showed most, because every post had to re-explain the company from scratch.",
+      "summary": "When I joined DiData, its visual identity was all over the place, and it wasn't always easy to understand what the company did. Social media was one of the places where this showed the most, so I worked on making the posts clearer while giving them a more consistent look.",
       "client": "DiData, Switzerland",
       "role": "Lead Designer",
       "services": "Branding, social media design",
-      "body": "## The problem\n\nDiData's brand purpose and offerings were not coming across. The identity was unclear and visually inconsistent, so each post asked the reader to work out what the company actually did.\n\nSocial is unforgiving that way. Someone sees one post out of context, and it either lands in two seconds or it does not land at all.\n\n## What I did\n\nConsistent, on brand visuals built to make the mission and services understandable, while reinforcing recognition and professionalism.\n\n_Add whether there was a template system, roughly how many posts, and which formats kept recurring. The volume number matters here: consistency across three posts is easy, across two years is a system._\n\n## The result\n\n_Add the outcome._",
-      "galleryColumns": "2",
-      "gallery": [],
+      "body": "## The problem\n\nDiData had a lot to communicate, but its social media didn't always make that easy. The visuals felt inconsistent, and the message wasn't always clear, especially for someone coming across the company for the first time.\n\nSocial  is unforgiving that way. Someone sees one post out of context, and they either understand it in two seconds or not not at all.\n\n## What I did\n\nI worked on creating social media posts that were easier to follow and more consistent with DiData's identity.\n\nThe topics varied quite a bit, from explaining the company's services to sharing updates and activities. My job was to find a way to make all of that fit under one visual direction without making every post look the same.\n\n## The result\n\nOver time, the posts developed a more consistent look and made DiData's work easier to communicate. They also gave the company's social media a clearer visual identity.",
+      "galleryColumns": "3",
+      "gallery": [
+        {
+          "heading": "",
+          "columns": "1",
+          "items": [
+            {
+              "src": "/assets/img/work/02-social-media-banners.jpg",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "heading": "",
+          "columns": "6",
+          "items": [
+            {
+              "src": "/assets/img/work/Artboard 1-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 2-2.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 7-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 8-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 9-1.png",
+              "video": "",
+              "caption": ""
+            },
+            {
+              "src": "/assets/img/work/Artboard 10.png",
+              "video": "",
+              "caption": ""
+            }
+          ]
+        }
+      ],
       "files": [],
       "link": "https://www.linkedin.com/company/swissdidata/posts/?feedView=all",
       "date": "2023-05"
